@@ -1,5 +1,5 @@
 ## Overview
-The **GBA Save Fix Patcher** is a tool that applies security patches to Game Boy Advance ROMs to improve compatibility and stability of the save system. There are two types of patches: **SRAM patches** and **Battery patches**.
+The **GBA Save Fix Patcher** is a tool that applies patches to Game Boy Advance ROMs to improve compatibility and stability of the save system. There are two types of patches: **SRAM patches** and **Battery patches**.
 
 ## Parameter Analysis
 
