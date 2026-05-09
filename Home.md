@@ -3,55 +3,6 @@
 Welcome to the **GBA Save Fix Patcher** documentation. This tool applies security patches to Game Boy Advance ROMs to improve compatibility and stability of the save system.
 
 ---
-
-## 📚 Documentation Available
-
-Choose your preferred language to view the complete execution flow explanation:
-
-### 🇪🇸 Español (Spanish)
-
-**Explicación del Flujo de Ejecución - GBA Save Fix Patcher**
-
-Documentación completa en español que detalla todos los pasos que ejecuta el programa, incluyendo fragmentos de código C# y ejemplos de salida.
-
-👉 [**Explicación-del-Flujo-de-Ejecución-‐-GBA-Save-Fix-Patcher**](Explicación-del-Flujo-de-Ejecución-‐-GBA-Save-Fix-Patcher)
-
-**Contenido:**
-- Análisis de parámetros
-- Ejecución sin argumentos
-- Ejecución con archivo .gba
-- Pasos de ejecución detallados (Validación, SRAM patches, Battery patches, etc.)
-- Funciones auxiliares clave
-- Diagrama de flujo visual
-- Ejemplos de salida completa
-- Tipos de flash soportados
-- Información técnica
-- Casos de error comunes
-
----
-
-### 🇬🇧 English
-
-**GBA Save Fix Patcher - Execution Flow Explanation**
-
-Complete documentation in English detailing all the steps the program executes, including C# code snippets and output examples.
-
-👉 [**GBA-Save-Fix-Patcher-‐-Execution-Flow-Explanation**](GBA-Save-Fix-Patcher-‐-Execution-Flow-Explanation)
-
-**Contents:**
-- Parameter Analysis
-- Execution Without Arguments
-- Execution With .gba File
-- Detailed Execution Steps (Validation, SRAM patches, Battery patches, etc.)
-- Key Helper Functions
-- Visual Flow Chart
-- Complete Output Example
-- Supported Flash Types
-- Technical Information
-- Common Error Cases
-
----
-
 ## 🚀 Quick Start
 
 ### Basic Usage
